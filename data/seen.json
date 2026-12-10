@@ -1,13 +1,5 @@
 {
   "urls": {
-    "http://forex.eastmoney.com/a/202611103926629168.html": "2026-11-10",
-    "https://finance.sina.com.cn/money/bank/gsdt/2026-11-09/doc-iniycwis2821259.shtml": "2026-11-10",
-    "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-09/doc-iniycwiw3222210.shtml": "2026-11-10",
-    "http://finance.eastmoney.com/a/202611093926462559.html": "2026-11-10",
-    "http://forex.eastmoney.com/a/202611093926228882.html": "2026-11-10",
-    "https://finance.sina.com.cn/jryx/fd/2026-11-09/doc-iniycmua3322976.shtml": "2026-11-10",
-    "https://finance.sina.com.cn/jryx/fd/2026-11-09/doc-iniycmtu6305981.shtml": "2026-11-10",
-    "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-09/doc-iniycrzy3294680.shtml": "2026-11-10",
     "http://finance.eastmoney.com/a/202611103927517971.html": "2026-11-11",
     "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-10/doc-iniyfuyw5979057.shtml": "2026-11-11",
     "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-10/doc-iniyfuyw5974708.shtml": "2026-11-11",
@@ -131,17 +123,11 @@
     "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpttk6882497.shtml": "2026-12-10",
     "https://bank.eastmoney.com/a/202612093951021570.html": "2026-12-10",
     "https://finance.sina.com.cn/stock/zqgd/2026-12-09/doc-inkcpttf4060330.shtml": "2026-12-10",
-    "https://bond.eastmoney.com/a/202612093951140518.html": "2026-12-10"
+    "https://bond.eastmoney.com/a/202612093951140518.html": "2026-12-10",
+    "https://bank.eastmoney.com/a/202612103952544047.html": "2026-12-11",
+    "https://bank.eastmoney.com/a/202612113952780951.html": "2026-12-11"
   },
   "fps": {
-    "央行政策利率换锚平稳落地隔夜逆回购成新锚DR00": "2026-11-10",
-    "中邮消金挂牌近30亿个贷不良涉及907万户借款人": "2026-11-10",
-    "年内15家银行零售条线换帅AUM普遍高增零售贷款": "2026-11-10",
-    "9月末四川普惠小微贷款余额突破16万亿元利率降0": "2026-11-10",
-    "1至9月四川金融五篇大文章贷款余额突破5万亿元同": "2026-11-10",
-    "石狮农商行被罚130万元个人经营性贷款三查不尽职": "2026-11-10",
-    "一人被禁业八年个人经营性贷款贷前调查不尽职贷后管": "2026-11-10",
-    "10月金融数据前瞻新增人民币贷款或同比少增社融增": "2026-11-10",
     "广州公积金支持全国买房提取租房月提上限8000元": "2026-11-11",
     "普惠小微贷款余额385万亿元创新高利率降至357": "2026-11-11",
     "免费领养变24期分期猫贷逾期年化1314黑猫投诉": "2026-11-11",
@@ -265,6 +251,8 @@
     "上海金融监管局单日披露15张罚单信贷业务成重灾区": "2026-12-10",
     "中信银行单日挂牌4期个贷不良转让未偿本息合计21": "2026-12-10",
     "工商银行濮阳支行被罚60万元贷后管理不到位致个人": "2026-12-10",
-    "11月金融数据前瞻信贷或同比少增个贷负增长或延续": "2026-12-10"
+    "11月金融数据前瞻信贷或同比少增个贷负增长或延续": "2026-12-10",
+    "金融机构年末密集转让不良年内农商行挂牌数增133": "2026-12-11",
+    "信贷适配破解乡村融资难题天津农商绿色信贷余额23": "2026-12-11"
   }
 }
