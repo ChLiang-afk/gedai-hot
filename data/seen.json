@@ -1,12 +1,5 @@
 {
   "urls": {
-    "http://finance.eastmoney.com/a/202611103927517971.html": "2026-11-11",
-    "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-10/doc-iniyfuyw5979057.shtml": "2026-11-11",
-    "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-10/doc-iniyfuyw5974708.shtml": "2026-11-11",
-    "https://finance.sina.com.cn/money/bank/gsdt/2026-11-10/doc-iniyhfqw9166935.shtml": "2026-11-11",
-    "https://finance.sina.com.cn/money/bank/gsdt/2026-11-10/doc-iniyfzhw2652799.shtml": "2026-11-11",
-    "http://forex.eastmoney.com/a/202611103927640174.html": "2026-11-11",
-    "https://finance.sina.com.cn/roll/2026-11-10/doc-iniyfkmf2791086.shtml": "2026-11-11",
     "https://finance.sina.com.cn/jjxw/2026-11-11/doc-iniykqvx2239406.shtml": "2026-11-12",
     "https://finance.sina.com.cn/jjxw/2026-11-11/doc-iniykkqa9114406.shtml": "2026-11-12",
     "https://finance.sina.com.cn/money/bank/gsdt/2026-11-11/doc-iniykehe9132945.shtml": "2026-11-12",
@@ -125,16 +118,13 @@
     "https://finance.sina.com.cn/stock/zqgd/2026-12-09/doc-inkcpttf4060330.shtml": "2026-12-10",
     "https://bond.eastmoney.com/a/202612093951140518.html": "2026-12-10",
     "https://bank.eastmoney.com/a/202612103952544047.html": "2026-12-11",
-    "https://bank.eastmoney.com/a/202612113952780951.html": "2026-12-11"
+    "https://bank.eastmoney.com/a/202612113952780951.html": "2026-12-11",
+    "https://bank.eastmoney.com/a/202612113953382423.html": "2026-12-12",
+    "https://finance.eastmoney.com/a/202612123953947061.html": "2026-12-12",
+    "https://bank.eastmoney.com/a/202612113953797924.html": "2026-12-12",
+    "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-10/doc-inkcspqi6569431.shtml": "2026-12-12"
   },
   "fps": {
-    "广州公积金支持全国买房提取租房月提上限8000元": "2026-11-11",
-    "普惠小微贷款余额385万亿元创新高利率降至357": "2026-11-11",
-    "免费领养变24期分期猫贷逾期年化1314黑猫投诉": "2026-11-11",
-    "六大行不良率四降两升零售承压个贷不良率最高升至2": "2026-11-11",
-    "广州农商行批量挂牌5331亿元信用卡不良涉及70": "2026-11-11",
-    "票据利率持续05地板价四季度票据到期1073万亿": "2026-11-11",
-    "利率自律机制核心成员15家增至18家3家城商行首": "2026-11-11",
     "央行三季度货政报告贷款利率房贷利率均已降至3左右": "2026-11-12",
     "央行推动贷款利率定价基准改革探索挂钩DR001的": "2026-11-12",
     "仅农行邮储的零售贷款在增长": "2026-11-12",
@@ -253,6 +243,10 @@
     "工商银行濮阳支行被罚60万元贷后管理不到位致个人": "2026-12-10",
     "11月金融数据前瞻信贷或同比少增个贷负增长或延续": "2026-12-10",
     "金融机构年末密集转让不良年内农商行挂牌数增133": "2026-12-11",
-    "信贷适配破解乡村融资难题天津农商绿色信贷余额23": "2026-12-11"
+    "信贷适配破解乡村融资难题天津农商绿色信贷余额23": "2026-12-11",
+    "光大银行四季度密集挂牌转让个人不良贷款未偿本息逾": "2026-12-12",
+    "透视助贷三季报盈利承压放款收缩机构突围合规与科技": "2026-12-12",
+    "中信银行单日挂牌5期个贷不良转让未偿本息合计56": "2026-12-12",
+    "中央经济工作会议部署完善住房需求支持政策分析师判": "2026-12-12"
   }
 }
