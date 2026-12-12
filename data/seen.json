@@ -1,11 +1,5 @@
 {
   "urls": {
-    "https://finance.sina.com.cn/jjxw/2026-11-11/doc-iniykqvx2239406.shtml": "2026-11-12",
-    "https://finance.sina.com.cn/jjxw/2026-11-11/doc-iniykkqa9114406.shtml": "2026-11-12",
-    "https://finance.sina.com.cn/money/bank/gsdt/2026-11-11/doc-iniykehe9132945.shtml": "2026-11-12",
-    "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-11/doc-iniykqvu8325354.shtml": "2026-11-12",
-    "http://finance.eastmoney.com/a/202611113928745220.html": "2026-11-12",
-    "https://m.drdshuichuli.com/articles/daily-8cd14a13a099.html": "2026-11-12",
     "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-12/doc-iniynpnv1168832.shtml": "2026-11-13",
     "http://bank.eastmoney.com/a/202611123929653487.html": "2026-11-13",
     "https://finance.sina.com.cn/jryx/bank/2026-11-12/doc-iniynppa8474102.shtml": "2026-11-13",
@@ -122,15 +116,12 @@
     "https://bank.eastmoney.com/a/202612113953382423.html": "2026-12-12",
     "https://finance.eastmoney.com/a/202612123953947061.html": "2026-12-12",
     "https://bank.eastmoney.com/a/202612113953797924.html": "2026-12-12",
-    "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-10/doc-inkcspqi6569431.shtml": "2026-12-12"
+    "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-10/doc-inkcspqi6569431.shtml": "2026-12-12",
+    "https://bank.eastmoney.com/a/202612123953961816.html": "2026-12-13",
+    "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvtyv5951898.shtml": "2026-12-13",
+    "https://bank.eastmoney.com/a/202612113953802138.html": "2026-12-13"
   },
   "fps": {
-    "央行三季度货政报告贷款利率房贷利率均已降至3左右": "2026-11-12",
-    "央行推动贷款利率定价基准改革探索挂钩DR001的": "2026-11-12",
-    "仅农行邮储的零售贷款在增长": "2026-11-12",
-    "互联网贷款自律工作委员会进入成立程序19家助贷平": "2026-11-12",
-    "河南省直公积金装修提取最高15万元标准1500元": "2026-11-12",
-    "十月银行业被罚超九千万元信贷类罚单82张占比51": "2026-11-12",
     "零售高增长退潮谁扛起银行信贷增量": "2026-11-13",
     "AI换脸伪造材料金融黑灰产职业化警方破获非法催收": "2026-11-13",
     "交通银行副行长周万阜下半年以来零售信贷不良率增长": "2026-11-13",
@@ -247,6 +238,9 @@
     "光大银行四季度密集挂牌转让个人不良贷款未偿本息逾": "2026-12-12",
     "透视助贷三季报盈利承压放款收缩机构突围合规与科技": "2026-12-12",
     "中信银行单日挂牌5期个贷不良转让未偿本息合计56": "2026-12-12",
-    "中央经济工作会议部署完善住房需求支持政策分析师判": "2026-12-12"
+    "中央经济工作会议部署完善住房需求支持政策分析师判": "2026-12-12",
+    "银行业年末加速出清不良资产10亿级不良资产包频频": "2026-12-13",
+    "收到律师函称名下有贷款将逾期北京警方提示别急着转": "2026-12-13",
+    "中信银行单日挂牌7期个贷不良转让未偿本息合计75": "2026-12-13"
   }
 }
