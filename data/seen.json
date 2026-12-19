@@ -1,9 +1,5 @@
 {
  "urls": {
-  "http://bank.eastmoney.com/a/202611183934298132.html": "2026-11-19",
-  "https://finance.sina.com.cn/roll/2026-11-16/doc-iniywwzf1268699.shtml": "2026-11-19",
-  "http://bank.eastmoney.com/a/202611183934122292.html": "2026-11-19",
-  "https://jx.ifeng.com/c/8y7d9aLgSpa": "2026-11-19",
   "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-19/doc-inizfqem6388931.shtml": "2026-11-20",
   "http://bank.eastmoney.com/a/202611203935442138.html": "2026-11-20",
   "http://bank.eastmoney.com/a/202611193935229795.html": "2026-11-20",
@@ -113,13 +109,16 @@
   "https://bank.eastmoney.com/a/202612183958908118.html": "2026-12-19",
   "https://bank.eastmoney.com/a/202612183959102475.html": "2026-12-19",
   "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1283341&itemId=915": "2026-12-19",
-  "https://bank.eastmoney.com/a/202612183959355326.html": "2026-12-19"
+  "https://bank.eastmoney.com/a/202612183959355326.html": "2026-12-19",
+  "https://news.sina.com.cn/c/2026-12-19/doc-inkermqu8843140.shtml": "2026-12-20",
+  "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/china-likely-to-keep-benchmark-lending-rates-unchanged-for-19th-straight-month/articleshow/136845214.cms": "2026-12-20",
+  "https://finance.sina.com.cn/stock/zqgd/2026-12-18/doc-inkepnwq6039879.shtml": "2026-12-20",
+  "https://finance.sina.com.cn/stock/zqgd/2026-12-18/doc-inkepnxk3111153.shtml": "2026-12-20",
+  "https://k.sina.com.cn/article_1279746217_4c4760a900101qnqw.html": "2026-12-20",
+  "https://finance.sina.com.cn/jryx/fd/2026-12-18/doc-inkepxnk6055543.shtml": "2026-12-20",
+  "http://news.cnwest.com/bwyc/a/2026/12/18/23495163.html": "2026-12-20"
  },
  "fps": {
-  "蓝海银行回应龙环汇丰33亿争议借款人须通过官方渠": "2026-11-19",
-  "广州公积金提取新政落地全国购房可提租房月提最高8": "2026-11-19",
-  "杭州银行适时加大零售不良贷款核销力度": "2026-11-19",
-  "万载农商行北门支行被罚30万贷款管理不审慎": "2026-11-19",
   "普惠贷款已达385万亿大行下沉抢客份额近半中小银": "2026-11-20",
   "小微信贷考核松绑半年后一线指标压力未散投放逻辑转": "2026-11-20",
   "今年不良转让规模已超3600亿农商行同比增近55": "2026-11-20",
@@ -229,6 +228,13 @@
   "平安银行第128期个贷不良未偿本息981亿元转让": "2026-12-19",
   "中信银行单日挂牌4期个贷不良未偿本息合计423亿": "2026-12-19",
   "国家金融监督管理总局有关司局负责人就银行保险机构": "2026-12-19",
-  "金融消费投诉处理新规出台对金融消费者影响几何曾刚": "2026-12-19"
+  "金融消费投诉处理新规出台对金融消费者影响几何曾刚": "2026-12-19",
+  "武汉公积金贷款还款纾困12月21日起实施可展期延": "2026-12-20",
+  "12月LPR预期连续第19个月持稳5年期以上维持": "2026-12-20",
+  "中原银行开封分行挂牌第3期经营贷不良未偿本息63": "2026-12-20",
+  "工商银行江西分行挂牌今年第1期消费贷不良未偿本息": "2026-12-20",
+  "云和农商行被罚205万元涉个人经营性贷款管理不到": "2026-12-20",
+  "农业银行榆林分行贷款三查不审慎被罚95万元2人遭": "2026-12-20",
+  "陕西普惠小微贷款余额同比增1121涉农增速高出5": "2026-12-20"
  }
 }
