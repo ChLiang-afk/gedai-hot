@@ -1,10 +1,5 @@
 {
   "urls": {
-    "http://finance.eastmoney.com/a/202611253939875580.html": "2026-11-26",
-    "http://bank.eastmoney.com/a/202611263939958250.html": "2026-11-26",
-    "http://finance.eastmoney.com/a/202611253939870852.html": "2026-11-26",
-    "https://finance.sina.com.cn/jryx/bank/2026-11-25/doc-inizxxyc1835383.shtml": "2026-11-26",
-    "http://bank.eastmoney.com/a/202611253939623297.html": "2026-11-26",
     "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-26/doc-inkaapnx1314194.shtml": "2026-11-27",
     "http://bank.eastmoney.com/a/202611263940890096.html": "2026-11-27",
     "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-26/doc-inkaaaxe8183475.shtml": "2026-11-27",
@@ -135,14 +130,18 @@
     "https://163.com/dy/article/LF1M63SF0519RMOP.html": "2026-12-26",
     "https://163.com/dy/article/LF0P20KO05568W0A.html": "2026-12-26",
     "https://bank.eastmoney.com/a/202612263964701747.html": "2026-12-26",
-    "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1283948&itemId=915": "2026-12-26"
+    "https://www.nfra.gov.cn/cn/view/pages/ItemDetail.html?docId=1283948&itemId=915": "2026-12-26",
+    "https://gs.ifeng.com/c/8z9AsNcmksu": "2026-12-27",
+    "https://m.36kr.com/p/4066524153140102": "2026-12-27",
+    "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html": "2026-12-27",
+    "https://fintecdaily.com/gaoxizhudai1226": "2026-12-27",
+    "https://finance.sina.cn/2026-12-25/detail-inkfiztf7075828.d.html?cid=76653&node_id=76653&oid=%E4%BF%A1%E7%94%A8%E5%8D%A1%E6%95%B0%E6%8D%AE%E5%BA%93%EF%BC%9CTg%E5%AE%A2%E6%9C%8D:Lm66bot%EF%BC%9EGGd9&vt=4": "2026-12-27",
+    "https://hznews.hangzhou.com.cn/chengshi/content/2026-12/24/content_9442052.htm": "2026-12-27",
+    "https://liaon.ifeng.com/c/8z9R5XdOcBm": "2026-12-27",
+    "http://pt.fjsen.com/xw/2026-12/26/content_32305951.htm": "2026-12-27",
+    "https://finance.ifeng.com/c/8z8jHzPiLFR": "2026-12-27"
   },
   "fps": {
-    "静音之后贷款中介沉渣泛起": "2026-11-26",
-    "普惠信贷瞄准需求滋养小微主体": "2026-11-26",
-    "鸿飞融担因违反征信管理规定被罚多家银行消金刚公告": "2026-11-26",
-    "互金协会通报停车费页面违规营销贷款弹窗最高可贷2": "2026-11-26",
-    "邮储银行挂牌3期个贷不良转让未偿本息合计242亿": "2026-11-26",
     "10万贷款到手仅2300元背债人包装贷案4人一审": "2026-11-27",
     "海尔消金挂牌首期不良贷款本金345亿元利息171": "2026-11-27",
     "中国互联网金融协会召开互联网助贷业务规范健康发展": "2026-11-27",
@@ -273,6 +272,15 @@
     "光大银行上海7张机构罚单合计310万元经营贷违规": "2026-12-26",
     "昭通公积金三项购房支持政策延至2027年底含帮父": "2026-12-26",
     "消金智能体进入核心流程蚂蚁消金策略研发由30天压": "2026-12-26",
-    "金融监管总局与最高法联合发布金融纠纷多元化解典型": "2026-12-26"
+    "金融监管总局与最高法联合发布金融纠纷多元化解典型": "2026-12-26",
+    "兰州商转公还满6个月可办公积金贷款新增征信三道门": "2026-12-27",
+    "35家上市银行个人贷款较年初减少3257亿元零售": "2026-12-27",
+    "央行四季度例会适度宽松不变保持社会综合融资成本低": "2026-12-27",
+    "民营银行净息差369却净利降三成高息助贷被坏账吃": "2026-12-27",
+    "银行车贷年末抢客贴息1个百分点高息高返整改持续": "2026-12-27",
+    "杭州支持个体工商户创业担保贷款最高50万元贴息最": "2026-12-27",
+    "浙商银行沈阳分行违规发放个人贷款被罚80万元": "2026-12-27",
+    "建行莆田善营贷纯信用授信文旅商户7家累计1100": "2026-12-27",
+    "交通银行庆阳分行个人贷款管理不审慎被罚30万元": "2026-12-27"
   }
 }
